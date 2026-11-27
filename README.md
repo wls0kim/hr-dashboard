@@ -4,6 +4,8 @@
 
 **[대시보드 보기](https://wls0kim.github.io/hr-dashboard/)**
 
+![Overview 화면](preview.png)
+
 ## 화면 구성
 
 | 화면 | 내용 |
